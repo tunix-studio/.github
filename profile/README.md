@@ -12,13 +12,13 @@ Quiet software that respects your attention — transparent, reversible, and a p
 
 ---
 
-### 🐬 Cleant
+### 🐬 tclean
 
 A calm, lightweight **macOS disk cleaner**. Reclaim space from caches, logs, developer
 junk, leftovers, large/old files and duplicates — you review everything, and nothing is
 removed without your go‑ahead (move‑to‑Trash by default).
 
-**[Download ↓](https://github.com/tunix-studio/cleant/releases/latest)**  ·  **[Source](https://github.com/tunix-studio/cleant)**  ·  Apache‑2.0
+**[Download ↓](https://github.com/tunix-studio/tclean/releases/latest)**  ·  **[Source](https://github.com/tunix-studio/tclean)**  ·  Apache‑2.0
 
 ---
 
